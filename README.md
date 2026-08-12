@@ -1,3 +1,5 @@
+
+
 ## MOVING TO PYTHON 3 SOON AND IMPLEMENTING UPDATES, SIT TIGHT
 
 
@@ -38,7 +40,7 @@ Full details on how to use Skiptracer are on the wiki located [here](https://git
 
 To-Do
 ----
-Skiptracer is intedned to be a community driven application. If you are interested in helping out drop us a note.
+Skiptracer is intended to be a community driven application. If you are interested in helping out drop us a note.
 
 * Finish converting to Python3 - Py2 EoL is 1/1/20
 * Add more API support
